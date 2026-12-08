@@ -1,0 +1,19 @@
+# Python 3.10+ (tested on 3.12.10, Windows)
+# Install:  python -m pip install -r requirements.txt
+
+# --- used by bot.py ---
+discord.py>=2.5.2
+PyAutoGUI>=0.9.54
+PyGetWindow>=0.0.9
+opencv-python>=4.11.0.86
+Pillow>=12.2.0
+PyScreeze>=1.0.1
+
+# --- used by bot_features.py ---
+psutil>=7.2.2
+pyperclip>=1.9.0
+
+# --- used by bot_advanced.py ---
+numpy>=1.26
+sounddevice>=0.5.1
+pytesseract>=0.3.13

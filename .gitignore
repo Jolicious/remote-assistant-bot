@@ -1,0 +1,23 @@
+# Secrets and local state
+token.txt
+.env
+bot_audit.log
+bot_config.json
+macros.json
+tasks.json
+updates/
+
+# Python
+__pycache__/
+*.py[cod]
+*.bak
+
+# Generated media
+*.png
+*.mp4
+*.wav
+*.zip
+
+# OS
+Thumbs.db
+desktop.ini
