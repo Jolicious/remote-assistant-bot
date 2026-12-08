@@ -5,6 +5,14 @@ screenshots, webcam, shell/PowerShell, file transfer, clipboard, input
 automation, screen recording, OCR, scheduling, fleet heartbeats and
 device geolocation.
 
+## Platform support
+
+**Windows only.** The bot currently runs only on Windows 10/11. It depends on
+Win32 APIs, PowerShell, WMI, `netsh`, `shutdown.exe` and Discord's Windows
+session model, so Linux and macOS are not supported. A Linux port would need
+replacement implementations for most of the system, media and automation
+commands.
+
 > This tool gives whoever can post in the bot's channel control of the host.
 > Run it on hardware you own, in a private Discord server, and lock it down
 > with `ALLOWED_USER_IDS` / DM-only mode before real use.
@@ -67,7 +75,8 @@ Send `!help` for the full, category-grouped list. Highlights:
 
 ## Notes
 
-- Windows only for most commands (uses Win32 APIs, PowerShell, `netsh`, WMI).
+- Windows only (see Platform support). Most commands use Win32 APIs, PowerShell,
+  `netsh` and WMI.
 - `!location win` falls back to public-IP geolocation when the Windows
   Location API is blocked or times out; the reply shows which source was used.
 - Wi-Fi mode sends visible BSSIDs to the public BeaconDB API.
